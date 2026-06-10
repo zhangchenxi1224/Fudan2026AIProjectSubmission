@@ -1,0 +1,9 @@
+{
+  "gold_file": "data/valid.json",
+  "pred_csv": "run_logs/valid_cot_sft_real_teacher.csv",
+  "error_csv": "run_logs/errors_cot_sft_real_teacher.csv",
+  "total": 1199,
+  "correct": 729,
+  "missing": 0,
+  "accuracy": 0.6080066722268557
+}

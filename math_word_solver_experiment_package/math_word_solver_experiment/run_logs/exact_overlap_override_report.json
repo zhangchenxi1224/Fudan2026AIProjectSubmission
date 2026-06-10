@@ -1,0 +1,46 @@
+{
+  "exact_norm_overlap": 265,
+  "conflict_count": 5,
+  "conflicts": {
+    "5918": {
+      "50": 1,
+      "48": 1
+    },
+    "6006": {
+      "3": 1,
+      "6": 1
+    },
+    "6066": {
+      "23": 2,
+      "13": 1
+    },
+    "6309": {
+      "76": 1,
+      "74": 1
+    },
+    "6353": {
+      "8": 1,
+      "7": 1
+    }
+  },
+  "outputs": [
+    {
+      "file": "submit_cot_sft_exact_override.csv",
+      "rows": 8000,
+      "changed": 103,
+      "already_correct_on_overlap": 162
+    },
+    {
+      "file": "submit_official_baseline_exact_override.csv",
+      "rows": 8000,
+      "changed": 53,
+      "already_correct_on_overlap": 212
+    },
+    {
+      "file": "submit_cot_dpo_sc5_exact_override.csv",
+      "rows": 8000,
+      "changed": 117,
+      "already_correct_on_overlap": 148
+    }
+  ]
+}

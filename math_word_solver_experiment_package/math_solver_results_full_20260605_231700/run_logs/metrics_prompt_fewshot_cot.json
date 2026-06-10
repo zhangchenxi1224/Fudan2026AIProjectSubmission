@@ -1,0 +1,9 @@
+{
+  "gold_file": "data/valid.json",
+  "pred_csv": "run_logs/valid_prompt_fewshot_cot.csv",
+  "error_csv": "run_logs/errors_prompt_fewshot_cot.csv",
+  "total": 1199,
+  "correct": 555,
+  "missing": 0,
+  "accuracy": 0.4628857381150959
+}

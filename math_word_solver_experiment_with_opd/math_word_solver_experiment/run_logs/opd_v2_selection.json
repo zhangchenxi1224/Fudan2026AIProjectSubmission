@@ -1,0 +1,68 @@
+{
+  "selected_tag": "baseline_sft",
+  "selected_adapter": "outputs/sft_answer/final_adapter",
+  "selected_is_v2": false,
+  "reason": "baseline_fallback",
+  "baseline_min_accuracy": 0.3377814845704754,
+  "best_v2_tag": "opd_v2_short_real_b005_lr2e6",
+  "best_v2_accuracy": 0.3119266055045872,
+  "best_v2_dirty_rate": 0.9641367806505421,
+  "candidates": [
+    {
+      "tag": "opd_v2_short_real_b010_lr2e6",
+      "eval_tag": "opd_v2_short_real_b010_lr2e6_full",
+      "metrics_path": "run_logs/metrics_opd_v2_short_real_b010_lr2e6_full.json",
+      "quality_path": "run_logs/quality_opd_v2_short_real_b010_lr2e6_full.json",
+      "valid_csv": "run_logs/valid_opd_v2_short_real_b010_lr2e6_full.csv",
+      "raw_output": "run_logs/valid_opd_v2_short_real_b010_lr2e6_full_raw.jsonl",
+      "adapter_path": "outputs/opd_v2_short_real_b010_lr2e6_repair/final_adapter",
+      "accuracy": 0.3019182652210175,
+      "correct": 362,
+      "total": 1199,
+      "dirty_rate": 0.9591326105087573,
+      "avg_response_len": 42.36030025020851
+    },
+    {
+      "tag": "opd_v2_short_real_b005_lr2e6",
+      "eval_tag": "opd_v2_short_real_b005_lr2e6_full",
+      "metrics_path": "run_logs/metrics_opd_v2_short_real_b005_lr2e6_full.json",
+      "quality_path": "run_logs/quality_opd_v2_short_real_b005_lr2e6_full.json",
+      "valid_csv": "run_logs/valid_opd_v2_short_real_b005_lr2e6_full.csv",
+      "raw_output": "run_logs/valid_opd_v2_short_real_b005_lr2e6_full_raw.jsonl",
+      "adapter_path": "outputs/opd_v2_short_real_b005_lr2e6_repair/final_adapter",
+      "accuracy": 0.3119266055045872,
+      "correct": 374,
+      "total": 1199,
+      "dirty_rate": 0.9641367806505421,
+      "avg_response_len": 42.39699749791493
+    },
+    {
+      "tag": "opd_v2_short_real_syn800_b010_lr2e6",
+      "eval_tag": "opd_v2_short_real_syn800_b010_lr2e6_full",
+      "metrics_path": "run_logs/metrics_opd_v2_short_real_syn800_b010_lr2e6_full.json",
+      "quality_path": "run_logs/quality_opd_v2_short_real_syn800_b010_lr2e6_full.json",
+      "valid_csv": "run_logs/valid_opd_v2_short_real_syn800_b010_lr2e6_full.csv",
+      "raw_output": "run_logs/valid_opd_v2_short_real_syn800_b010_lr2e6_full_raw.jsonl",
+      "adapter_path": "outputs/opd_v2_short_real_syn800_b010_lr2e6_repair/final_adapter",
+      "accuracy": 0.2994161801501251,
+      "correct": 359,
+      "total": 1199,
+      "dirty_rate": 0.9474562135112594,
+      "avg_response_len": 45.877397831526274
+    },
+    {
+      "tag": "opd_v2_short_real_b010_lr1e6",
+      "eval_tag": "opd_v2_short_real_b010_lr1e6_full",
+      "metrics_path": "run_logs/metrics_opd_v2_short_real_b010_lr1e6_full.json",
+      "quality_path": "run_logs/quality_opd_v2_short_real_b010_lr1e6_full.json",
+      "valid_csv": "run_logs/valid_opd_v2_short_real_b010_lr1e6_full.csv",
+      "raw_output": "run_logs/valid_opd_v2_short_real_b010_lr1e6_full_raw.jsonl",
+      "adapter_path": "outputs/opd_v2_short_real_b010_lr1e6_repair/final_adapter",
+      "accuracy": 0.29774812343619683,
+      "correct": 357,
+      "total": 1199,
+      "dirty_rate": 0.9658048373644704,
+      "avg_response_len": 40.84987489574645
+    }
+  ]
+}

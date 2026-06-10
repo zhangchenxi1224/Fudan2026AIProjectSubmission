@@ -1,0 +1,10 @@
+﻿transformers>=4.43
+peft>=0.12
+trl>=0.9
+datasets>=2.20
+accelerate>=0.33
+pandas>=2.2
+tqdm>=4.66
+requests>=2.31
+modelscope>=1.15
+transformers<5

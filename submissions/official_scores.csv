@@ -1,0 +1,9 @@
+rank,filename,official_score,submitted_at,remark,method_family,official_submission_dir
+1,submit_cot_sft_real_teacher_full_sc5.csv,0.28687500000,2026/06/10 10:00,无备注,Teacher CoT-SFT full with SC@5,submissions/official
+2,submit_cot_sft_real_teacher_full.csv,0.27212500000,2026/06/09 23:05,new form cot sft,Teacher CoT-SFT full,submissions/official
+3,submit_cot_sft_real_teacher.csv,0.26875000000,2026/06/07 00:15,cot_sft based on teacher api,Teacher CoT-SFT,submissions/official
+4,submit_prompt_fewshot_cot_hybrid_sftfallback.csv,0.21062500000,2026/06/05 22:17,prompt based on COT,Prompt few-shot CoT with SFT fallback,submissions/official
+5,submit_prompt_fewshot_cot.csv,0.20937500000,2026/06/05 22:44,无备注,Prompt few-shot CoT,submissions/official
+6,submit_sft_answer_utf8_fixed.csv,0.14337500000,2026/06/05 11:58,fixed baseline,Answer-only SFT,submissions/official
+7,submit_sft_answer_aug.csv,0.14237500000,2026/06/05 16:05,无备注,Answer-only SFT with augmentation,submissions/official
+8,submit_cot_sft.csv,0.13312500000,2026/06/06 14:33,cot sft submitted,CoT-SFT without real teacher full generation,submissions/official

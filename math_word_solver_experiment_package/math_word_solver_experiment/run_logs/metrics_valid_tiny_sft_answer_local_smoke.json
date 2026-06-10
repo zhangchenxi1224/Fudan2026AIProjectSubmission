@@ -1,0 +1,9 @@
+{
+  "gold_file": "data\\valid_tiny.json",
+  "pred_csv": "run_logs\\valid_tiny_sft_answer_local_smoke.csv",
+  "error_csv": "run_logs\\errors_valid_tiny_sft_answer_local_smoke.csv",
+  "total": 2,
+  "correct": 0,
+  "missing": 0,
+  "accuracy": 0.0
+}

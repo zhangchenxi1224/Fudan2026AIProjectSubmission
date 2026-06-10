@@ -1,0 +1,21 @@
+{
+  "rollouts_file": "data/opd_rollouts_iter1.jsonl",
+  "pairs_file": "data/opd_pairs_iter1.jsonl",
+  "counters": {
+    "total_rollout_items": 10800,
+    "total_samples": 43192,
+    "pairs": 10800,
+    "pass_at_k_items": 8885,
+    "first_sample_correct_items": 7617
+  },
+  "source_counters": {
+    "chosen::teacher_correction": 1915,
+    "rejected::student_wrong_rollout": 4469,
+    "chosen::student_correct_rollout": 8885,
+    "rejected::synthetic_perturbed_answer": 6331
+  },
+  "pass_at_k": 0.8226851851851852,
+  "first_sample_accuracy": 0.7052777777777778,
+  "pair_yield": 1.0,
+  "examples_skipped": []
+}

@@ -1,0 +1,17 @@
+{
+  "rollouts_file": "data\\opd_rollouts_iter1.jsonl",
+  "pairs_file": "data\\opd_pairs_iter1.jsonl",
+  "counters": {
+    "total_rollout_items": 4,
+    "total_samples": 8,
+    "pairs": 4
+  },
+  "source_counters": {
+    "chosen::gold_fallback": 4,
+    "rejected::student_wrong_rollout": 4
+  },
+  "pass_at_k": 0.0,
+  "first_sample_accuracy": 0.0,
+  "pair_yield": 1.0,
+  "examples_skipped": []
+}

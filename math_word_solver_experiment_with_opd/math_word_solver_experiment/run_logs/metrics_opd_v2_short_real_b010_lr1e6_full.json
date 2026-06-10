@@ -1,0 +1,9 @@
+{
+  "gold_file": "data/valid.json",
+  "pred_csv": "run_logs/valid_opd_v2_short_real_b010_lr1e6_full.csv",
+  "error_csv": "run_logs/errors_opd_v2_short_real_b010_lr1e6_full.csv",
+  "total": 1199,
+  "correct": 357,
+  "missing": 0,
+  "accuracy": 0.29774812343619683
+}

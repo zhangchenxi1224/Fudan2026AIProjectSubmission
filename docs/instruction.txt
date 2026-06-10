@@ -1,0 +1,109 @@
+而是拆成 4 到 5 个清晰方案点。比较稳妥的组合如下：
+
+方案 1：Answer-only LoRA SFT
+
+这是最基础的可复现方案。输入题目，直接输出答案。
+
+对应代码：
+
+run_answer_sft.sh
+scripts/build_sft_data.py
+scripts/train_sft_lora.py
+scripts/infer_submit.py
+
+报告里写作：
+
+将数学应用题视为 question-to-answer 的监督学习任务，使用 Qwen2.5-0.5B-Instruct + LoRA 进行 SFT，作为所有后续方案的主 baseline。
+
+这个方案必须跑出：
+
+submit_sft_answer.csv
+valid_sft_answer.csv
+errors_sft_answer.csv
+线上分数截图
+方案 2：Prompt-only CoT / Few-shot CoT
+
+这个目前代码包里还没有作为单独脚本拆出来，但非常值得加。官方第一个扩展方向就是 CoT，包括 zero-shot CoT 和 few-shot CoT。
+
+做法是：
+
+不训练模型，直接用 Qwen2.5-0.5B-Instruct 推理。比较三种 prompt：
+
+A. 直接输出答案
+B. Zero-shot CoT：请一步一步思考，最后只输出答案
+C. Few-shot CoT：给 3~5 个带步骤样例，再让模型解题
+
+这个方案成本低，适合作为一个独立实验点。即使准确率不高，也能分析小模型纯 prompt 推理能力的局限。
+
+方案 3：Teacher CoT 数据构建 + CoT-SFT
+
+这是我已经在代码包里实现的主要扩展方案。
+
+核心思想是：原始训练集只有最终答案，没有解题步骤；因此用更强 teacher 模型基于训练题和 gold answer 生成解题步骤，再让 0.5B 学生模型学习“步骤 + 最终答案”。
+
+对应代码：
+
+scripts/build_cot_with_teacher.py
+scripts/build_sft_data.py --mode cot
+scripts/train_sft_lora.py
+
+报告里要重点分析：
+
+Answer-only SFT vs CoT-SFT
+
+如果 CoT-SFT 提升了，说明步骤监督增强了小模型对多步应用题的理解。
+如果下降了，也可以分析 teacher CoT 噪声、输出过长、小模型容量不足等原因。
+
+方案 4：训练数据增强 + SFT
+
+这个可以独立出来作为“数据构建方案”。官方也明确提到，当前数据存在不足，可以基于现有数据扩充，比如更改原题数字、合成新数据。
+
+我已经写了：
+
+scripts/augment_with_teacher.py
+
+你们可以用 teacher 对训练题进行改写，例如：
+
+原题：
+
+商店有4框苹果，每框55千克，已经卖出135千克，还剩多少千克苹果？
+
+增强题：
+
+仓库有6箱橙子，每箱48千克，已经运走156千克，还剩多少千克橙子？
+
+然后重新计算答案，并加入训练集。
+
+实验对比：
+
+原始训练集 SFT
+vs
+原始训练集 + 增强训练集 SFT
+
+这可以作为一个比较清晰的方案点。
+
+方案 5：DPO 偏好优化
+
+官方扩展方向里也明确提到 RLHF + DPO，要求构建偏好数据，正确 CoT 作为 preferred/chosen，错误 CoT 作为 rejected。
+
+当前代码包已经写了：
+
+scripts/build_dpo_data.py
+scripts/train_dpo_lora.py
+
+目前默认 rejected 是“扰动最终答案”的错误样本。更好的做法是：
+
+先用 CoT-SFT 模型对训练集采样多条回答；
+用答案抽取器判断哪些回答错了；
+把真实错误回答作为 rejected；
+正确答案或 teacher CoT 作为 chosen；
+用 DPO 训练。
+
+实验对比：
+
+CoT-SFT
+vs
+CoT-SFT + DPO
+
+如果 DPO 有提升，就说明偏好优化减少了最终答案错误。
+如果没有提升，也能分析：rejected 太简单、偏好对质量不高、DPO 过拟合、小模型容量有限等。xq

@@ -1,0 +1,3 @@
+method,total,correct,missing,accuracy,pred_csv,error_csv
+cot_dpo_sc5,1199,347,0,0.28940783986655544,run_logs/valid_cot_dpo_sc5.csv,run_logs/errors_cot_dpo_sc5.csv
+cot_sft,1199,374,0,0.3119266055045872,run_logs/valid_cot_sft.csv,run_logs/errors_cot_sft.csv

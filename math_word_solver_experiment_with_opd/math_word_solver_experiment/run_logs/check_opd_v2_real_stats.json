@@ -1,0 +1,169 @@
+{
+  "rollouts_file": "D:\\2026AritificialIntelligence\\Final\\math_word_solver_experiment_with_opd\\cluster_results_20260606_164922\\data\\opd_rollouts_iter1.jsonl",
+  "pairs_file": "run_logs\\check_opd_pairs_v2_real.jsonl",
+  "teacher_pairs_file": "D:\\2026AritificialIntelligence\\Final\\math_word_solver_experiment_with_opd\\cluster_results_20260606_164922\\data\\opd_pairs_iter1.jsonl",
+  "counters": {
+    "total_rollout_items": 10800,
+    "pairs": 4465,
+    "real_wrong_pairs": 4465,
+    "teacher_verified_pairs": 1914,
+    "skipped": 6335,
+    "skip::no_usable_real_wrong": 6326,
+    "skipped_dirty": 6335,
+    "skip::dirty_gold": 9
+  },
+  "source_counters": {
+    "chosen::teacher_verified_cached": 1914,
+    "rejected::student_wrong_answer_only": 4465,
+    "chosen::gold_short_answer": 2551
+  },
+  "real_wrong_pairs": 4465,
+  "teacher_verified_pairs": 1914,
+  "synthetic_pairs": 0,
+  "skipped_dirty": 6335,
+  "chosen_avg_len": 2.926763717805151,
+  "rejected_avg_len": 2.7780515117581186,
+  "pair_yield": 0.4134259259259259,
+  "examples_skipped": [
+    {
+      "id": "4",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "5",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "7",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "8",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "11",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "13",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "14",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "15",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "16",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "17",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "20",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "26",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "27",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "28",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "31",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "32",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "33",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "34",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "36",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    },
+    {
+      "id": "45",
+      "skip_reason": "no_usable_real_wrong",
+      "prompt_mode": "answer",
+      "num_samples": 4,
+      "num_correct": 4
+    }
+  ]
+}

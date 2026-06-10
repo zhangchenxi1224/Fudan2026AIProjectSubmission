@@ -1,0 +1,11 @@
+{
+  "max_length": 640,
+  "max_prompt_length": 512,
+  "num_train_epochs": 1,
+  "learning_rate": 2e-6,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "beta": 0.10,
+  "rpo_alpha": 0.20,
+  "seed": 2026
+}

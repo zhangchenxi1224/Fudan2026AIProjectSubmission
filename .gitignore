@@ -1,0 +1,58 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+.venv-gpu/
+**/.venv-gpu/
+venv/
+env/
+*.egg-info/
+
+# Large archives and model artifacts
+*.zip
+*.tar.gz
+*.tgz
+*.whl
+wheels/
+**/wheels/
+models/
+**/models/
+outputs/
+**/outputs/
+**/checkpoint-*/
+**/checkpoint_*/
+**/pytorch_model*.bin
+**/model*.safetensors
+**/adapter_model.safetensors
+**/optimizer.pt
+**/scheduler.pt
+**/trainer_state.json
+
+# Large raw generations / intermediate datasets
+**/*_raw.jsonl
+**/teacher_*.jsonl
+**/opd_rollouts*.jsonl
+**/opd_pairs*.jsonl
+**/dpo_pairs*.jsonl
+
+# Logs that are usually too noisy for GitHub
+**/logs/
+*.out
+*.err
+
+# External cloned repos should not be committed as broken embedded repositories.
+external/
+**/external/
+
+# Mojibake report copies from downloaded cloud-result archives; canonical reports live at repo root/docs.
+math_word_solver_experiment_package/math_solver_results_full_20260605_231700/report/
+
+# Keep result summaries and submissions trackable:
+# - README.md
+# - report/*.md
+# - run_logs/metrics_*.json
+# - run_logs/summary.*
+# - submit_*.csv
